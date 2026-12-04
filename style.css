@@ -1,0 +1,60 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(135deg, #3b4cca, #7b3fe4);
+  color: #1c2233;
+}
+.quiz {
+  width: 100%;
+  max-width: 600px;
+  padding: 28px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+h1 { margin-bottom: 18px; text-align: center; color: #3b4cca; }
+.progress { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.9rem; color: #6b7280; }
+.progress-bar { height: 8px; margin-bottom: 20px; background: #e6e9f2; border-radius: 99px; overflow: hidden; }
+.progress-fill { height: 100%; background: #3b4cca; transition: width 0.3s; }
+.question-text { margin-bottom: 18px; font-size: 1.25rem; line-height: 1.4; }
+.options { display: flex; flex-direction: column; gap: 10px; }
+.option-btn {
+  padding: 12px 16px;
+  border: 2px solid #d5dbec;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.option-btn:hover:not(:disabled) { border-color: #3b4cca; background: #f1f4ff; }
+.option-btn:disabled { cursor: not-allowed; }
+.option-btn.correct { background: #d4f5dd; border-color: #1f9d4c; color: #145c2e; font-weight: 600; }
+.option-btn.wrong { background: #fbd9d9; border-color: #d93a3a; color: #8a1f1f; font-weight: 600; }
+.feedback { min-height: 24px; margin-top: 14px; font-weight: 600; }
+.feedback.correct { color: #1f9d4c; }
+.feedback.wrong { color: #d93a3a; }
+.btn {
+  display: block;
+  margin: 16px auto 0;
+  padding: 11px 28px;
+  border: none;
+  border-radius: 10px;
+  background: #3b4cca;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover:not(:disabled) { background: #2c3aa3; }
+.btn:disabled { background: #b8bfdc; cursor: not-allowed; }
+.result { text-align: center; }
+.result h2 { margin-bottom: 12px; }
+.result .score { font-size: 1.3rem; margin-bottom: 8px; }
+.result .message { color: #4b5563; }
